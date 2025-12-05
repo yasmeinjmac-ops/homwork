@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    // Object Literal – 3 Questions
+// Q1 – Student Object
+const student = {
+  name: "Amina",
+  age: 20,
+  course: "Data Science"
+};
+
+console.log(student);
+
+
+const car = {
+  brand: "Toyota",
+  model: "Corolla",
+  year: 2020
+};
+
+console.log(car);
+
+
+// Q3 – Mobile Phone Object
+const phone = {
+  company: "Samsung",
+  storage: "128GB",
+  battery: "85%"
+};
+
+console.log(phone);
+
+// Constructor Functions – 3 Questions
+// Q1 – Employee Constructor
+function Employee(name, salary, role) {
+  this.name = name;
+  this.salary = salary;
+  this.role = role;
+}
+
+const emp1 = new Employee("Khalid", 500, "Manager");
+console.log(emp1);
+
+// Q2 – Product Constructor
+function Product(productName, price, inStock) {
+  this.productName = productName;
+  this.price = price;
+  this.inStock = inStock;
+}
+
+const p1 = new Product("Laptop", 1200, true);
+console.log(p1);
+
+// Q3 – Book Constructor
+function Book(title, author, pages) {
+  this.title = title;
+  this.author = author;
+  this.pages = pages;
+}
+
+const book1 = new Book("JavaScript Basics", "John Doe", 250);
+console.log(book1);
+
+// ES6 Classes – 3 Questions
+// Q1 – Teacher Class
+class Teacher {
+  constructor(name = "Fatima", subject = "Math", experience = 5) {
+    this.name = name;
+    this.subject = subject;
+    this.experience = experience;
+  }
+}
+
+const teacher1 = new Teacher();
+console.log(teacher1);
+
+// Q2 – BankAccount Class
+
+class BankAccount {
+  constructor(accountNumber, ownerName, balance) {
+    this.accountNumber = accountNumber;
+    this.ownerName = ownerName;
+    this.balance = balance;
+  }
+}
+
+const acc1 = new BankAccount("AC12345", "Abdirahman", 3000);
+console.log(acc1);
+
+// Q3 – Animal Class
+class Animal {
+  constructor(type, color, age) {
+    this.type = type;
+    this.color = color;
+    this.age = age;
+  }
+}
+
+const cat = new Animal("Cat", "White", 2);
+console.log(cat);
+
+// ✅ 4️⃣ Accessing & Updating Elements – 3 Questions
+// Q1 – Laptop Object Update
+const laptop = {
+  brand: "Dell",
+  ram: "8GB",
+  price: 700
+};
+
+console.log(laptop.brand); // Access
+laptop.ram = "16GB";       // Update
+console.log(laptop);
+
+// Q2 – User Profile Object
+const profile = {
+  username: "Ali2025",
+  email: "ali@example.com",
+  age: 22
+};
+
+console.log(profile.email);           // old email
+profile.email = "ali.new@example.com"; // update
+console.log(profile);
+
+// Q3 – Hotel Room Object
+const room = {
+  roomNumber: 105,
+  price: 50,
+  type: "Single"
+};
+
+console.log(room.price); // old price
+room.price = 40;         // new price
+console.log(room);
+
+// ✅ 5️⃣ Add New Elements – 3 Questions
+// Q1 – Add Owner & Service Date
+
+const car2 = {
+  brand: "Honda",
+  model: "Civic",
+  year: 2019
+};
+
+car2.owner = "Omar";                  // dot notation
+car2["last-service-date"] = "2025-01-01";  // bracket notation
+
+console.log(car2);
+
+// Q2 – Student Add Age & Fav Subject
+const student2 = {
+  name: "Maryam",
+  grade: "A",
+  school: "Afbaro Academy"
+};
+
+student2.age = 18;                    // dot
+student2["favorite-subject"] = "Physics"; // bracket
+
+console.log(student2);
+
+// 3 – Shop Item Add Quantity & Discount
+const item = {
+  itemName: "Milk",
+  price: 2,
+  category: "Food"
+};
+
+item.quantity = 30;
+item["discount-percentage"] = 10;
+
+console.log(item);
+
+// 6️⃣ Iterating Through Objects – 3 Questions
+// Q1 – Restaurant Menu
+const menu = {
+  burger: 5,
+  pizza: 8,
+  juice: 3
+};
+
+for (let item in menu) {
+  console.log(item + ": $" + menu[item]);
+}
+
+// Q2 – City Info
+const city = {
+  population: 500000,
+  mayor: "Hassan",
+  area: "200 sq km"
+};
+
+for (let key in city) {
+  console.log(key + ": " + city[key]);
+}
+
+// Q3 – Classroom Schedule
+const schedule = {
+  math: "8:00 AM",
+  english: "10:00 AM",
+  science: "1:00 PM"
+};
+
+for (let subject in schedule) {
+  console.log(subject + " - " + schedule[subject]);
+}
+
+// 7️⃣ JSON – 3 Questions
+// Q1 – Object → JSON
+const jsonStr = '{"name":"Sara","age":25,"country":"Kenya"}';
+
+const person = JSON.parse(jsonStr);
+console.log(person.name);
+console.log(person.age);
+console.log(person.country);
+
+// Q2 – JSON → Object
+const jsonStr = '{"name":"Sara","age":25,"country":"Kenya"}';
+
+const person = JSON.parse(jsonStr);
+console.log(person.name);
+console.log(person.age);
+console.log(person.country);
+
+// Q3 – JSON → Object → JSON
+const weather = {
+  temperature: 32,
+  humidity: "70%",
+  condition: "Sunny"
+};
+
+const wJson = JSON.stringify(weather);
+const backToObj = JSON.parse(wJson);
+
+console.log(backToObj);
+
+</script>
+</body>
+</html>
